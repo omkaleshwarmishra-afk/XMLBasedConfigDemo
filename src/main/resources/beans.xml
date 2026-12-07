@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xmlns:util="http://www.springframework.org/schema/util"
+       xsi:schemaLocation="
+		http://www.springframework.org/schema/beans https://www.springframework.org/schema/beans/spring-beans.xsd
+		http://www.springframework.org/schema/util https://www.springframework.org/schema/util/spring-util.xsd">
+
+<!--   <bean-->
+<!--            id="orderService"-->
+<!--             class="in.strikes.OrderService">-->
+<!--        <constructor-arg ref="paymentService"/>-->
+<!--    </bean>-->
+
+<!--    <bean-->
+<!--            id="orderService"-->
+<!--            class="in.strikes.OrderService">-->
+<!--               <property name="paymentService" ref="paymentService"/>-->
+<!--    </bean>-->
+
+<!--    <bean-->
+<!--            id="paymentService"-->
+<!--          class="in.strikes.payment.PaymentService">-->
+<!--        <constructor-arg value="UPI"/>-->
+<!--        <constructor-arg value="3"/>-->
+<!--    </bean>-->
+
+<!--    <bean id=" upiPaymentService" class="in.strikes.payment.UPIPaymentService"/>-->
+
+<!--    <bean id=" cardPaymentService" class="in.strikes.payment.CardPaymentService"/>-->
+
+
+<!--       <bean-->
+<!--                id="orderService"-->
+<!--                 class="in.strikes.OrderService">-->
+<!--           <constructor-arg ref="cardPaymentService" />-->
+<!--                </bean>-->
+    <bean id="userService" class="in.strikes.UserService" >
+
+        <constructor-arg value="om"/>
+    </bean>
+
+</beans>
